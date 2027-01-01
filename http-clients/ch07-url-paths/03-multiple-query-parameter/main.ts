@@ -4,7 +4,7 @@ async function fetchTasks(
   baseURL: string,
   availability: Availability,
 ): Promise<Issue[]> {
-  let limit;
+  let limit: string;
   switch (availability){
 	case "Low":
 		limit = "1"
