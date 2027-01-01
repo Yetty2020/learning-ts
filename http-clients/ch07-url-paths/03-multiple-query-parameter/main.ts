@@ -8,14 +8,17 @@ async function fetchTasks(
   switch (availability){
 	case "Low":
 		limit = "1"
+        break;
 	case "Medium":
 		limit = "3"
+        break;
 	case "High":
 		limit = "5"
+        break;
   }
 	
 
-  const fullURL = `${baseURL}?sort=estimates&limit=${limit}`;
+  const fullURL = `${baseURL}?sort=estimate&limit=${limit}`;
   return getIssues(fullURL, apiKey);
 }
 
