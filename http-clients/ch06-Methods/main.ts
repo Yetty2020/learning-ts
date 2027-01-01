@@ -1,4 +1,4 @@
-import { UserProfile } from "./types";
+import type { UserProfile } from "./types.ts";
 
 async function updateUser(
     baseURL: string,
